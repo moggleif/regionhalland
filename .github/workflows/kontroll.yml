@@ -18,7 +18,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: Samma version som nattkörningen
         uses: ./.github/actions/installera
-      # Kommandot står i kungsbackakommuns gränssnitt mot datarepon (K110).
+      # Kommandot står i kungsbackakommuns gränssnitt mot datarepon (K110,
+      # ADR-0133 i kungsbackakommuns serie).
       - name: Kommunfilen går att läsa
         run: python -m kommunhandlingar.konfiguration kommuner/*.toml
       - name: Datakontrollerna

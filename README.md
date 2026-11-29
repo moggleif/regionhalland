@@ -83,7 +83,7 @@ main har ändrats under tiden, och körningens arbete då går förlorat.
 Repot har inga egna tester. Att en ändring inte ändrar något visas så här:
 
 - **Kodversionen:** webbplatsen byggs lokalt på samma commit av datat, före
-  och efter bytet i `kodversion.txt`, och de tre talen nedan ska vara samma.
+  och efter bytet i `kodversion.txt`. De tre talen nedan ska vara samma, eller skillnaden stå i PR:en.
 - **Arbetsflödena:** bygget i kontrollen visar att webbplatsen byggs; den
   publicerade webbplatsens artefakt `github-pages` ger samma tal med samma
   kommandon i den uppackade `artifact.tar`.
@@ -117,7 +117,7 @@ visar att metoden ger samma tal som CI och mellan byggen.
 
 ## Webbplatsen
 
-Webbplatsen har samma sidor som Kungsbackas och publiceras på
+Webbplatsen byggs med samma kod som Kungsbackas och publiceras på
 <https://moggleif.github.io/regionhalland/>. Menyn delar in organen i
 grupperna i inställningsfilen. Kallelser och protokoll visar texten på sin
 sida; bilagornas sidor visar härkomsten och länkar till Markdown-filen här,
