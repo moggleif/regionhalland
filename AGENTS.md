@@ -22,7 +22,7 @@ där. Att en ändring inte ändrar något visas med
   [K34](https://github.com/moggleif/kungsbackakommun/blob/main/docs/02-KRAV.md#k34--dokument-granskas-för-hand-och-granskningen-står-kvar).
 - **Spårfilerna** skrivs för hand, som [Sidorna över tid](README.md#sidorna-över-tid)
   beskriver, och [TACKNING.md](TACKNING.md) följer med i samma ändring.
-- **`kodversion.txt`** byts som [Körningen](README.md#körningen) beskriver.
+- **`kodversion.txt`** byts som [En ny kodversion](README.md#en-ny-kodversion) beskriver.
 - **Inställningarna** (`kommuner/regionhalland.toml`, `hamtning.toml`) och
   arbetsflödena och mallarna i `.github/` ändras för hand.
 
