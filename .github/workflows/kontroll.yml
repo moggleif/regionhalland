@@ -18,14 +18,12 @@ jobs:
       - uses: actions/checkout@v7
       - name: Samma version som nattkörningen
         uses: ./.github/actions/installera
+      # Kommandot står i kungsbackakommuns gränssnitt mot datarepon (K110,
+      # ADR-0133 i kungsbackakommuns serie).
       - name: Kommunfilen går att läsa
-        run: |
-          for kommunfil in kommuner/*.toml; do
-            python -c "import sys; from pathlib import Path; from kommunhandlingar.konfiguration import las; las(Path(sys.argv[1]))" "$kommunfil"
-          done
+        run: python -m kommunhandlingar.konfiguration kommuner/*.toml
       - name: Datakontrollerna
-        run: |
-          if [ -d data ]; then python -m kommunhandlingar.datakontroll data; fi
+        run: python -m kommunhandlingar.datakontroll data
       # Bygget fälls av en rad i en spårfil som inte står på källans sida, så
       # felet syns före merge (K106, ADR-0129 i kungsbackakommuns serie).
       # Nattkörningens PR, från en gren i repot, hoppas över: den ändrar inga
