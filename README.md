@@ -28,8 +28,7 @@ mer generell; här skrivs ingen egen kod.
 | `.github/nattkorning/`              | Nattkörningens delar och incheckning, som skript.           |
 | `.github/workflows/kontroll.yml`    | Datakontrollerna på varje PR och på main, och på PR:en, utom nattkörningens, ett bygge av webbplatsen utan publicering. |
 | `.github/workflows/webbplats.yml`   | Webbplatsen, byggd och publicerad efter varje merge, när en avvikelse ändras och vid manuell start. |
-| `.github/actions/installera/`       | Python och kodversionen, installerade för de tre flödena.   |
-| `.github/actions/levande/`          | Nattkörningens upptäckt och steg 2 för varje kommunfil.     |
+| `.github/actions/`                  | `installera`: Python och kodversionen för de tre flödena; `levande`: nattkörningens upptäckt och steg 2 för varje kommunfil. |
 | `.github/ISSUE_TEMPLATE/`           | Mallen för avvikelser i källan, med etiketten `avvikelse`.  |
 | `.github/pull_request_template.md`  | Mallen för en PR: vad som ändras och hur det kontrollerats. |
 | `AGENTS.md` och `CLAUDE.md`         | Vägledningen för den som arbetar i repot.                   |
@@ -37,18 +36,14 @@ mer generell; här skrivs ingen egen kod.
 ## Källan
 
 Regionen publicerar på Formpipe Meetings Plus, <https://politik.regionhalland.se/>.
-Uppmätt 2026-11-15:
-
-- **17 publika organ.** Organets sida listar alla dess möten, 2013–2027,
-  också kommande. Regionstyrelsens utskott har ingen egen sida.
-- **Mötets sida** har kallelsen, protokollet och bilagorna under varje
-  ärendepunkt, en PDF per bilaga. Zip-paketen läses inte.
-- **Samlingsmöten.** Några möten rymmer flera sammanträdens filer, och
-  datumet läses då ur filnamnet. De står i inställningsfilen, med skälet
-  för varje möte som inte ger någon kandidat.
-- **`robots.txt`** stänger bara `/admin`.
-- **Omfånget.** Den första upptäckten gav 20 632 filer: 804 protokoll,
-  742 kallelser och 19 086 bilagor, 2013–2026.
+Uppmätt 2026-11-15: **17 publika organ**, vars sidor listar alla möten
+2013–2027, också kommande; regionstyrelsens utskott har ingen egen sida.
+**Mötets sida** har kallelsen, protokollet och, under varje ärendepunkt, en
+PDF per bilaga; zip-paketen läses inte. **Samlingsmöten** rymmer flera
+sammanträdens filer, och datumet läses då ur filnamnet; de står i
+inställningsfilen, med skälet för varje möte som inte ger någon kandidat.
+**`robots.txt`** stänger bara `/admin`. Den första upptäckten gav 20 632
+filer: 804 protokoll, 742 kallelser och 19 086 bilagor, 2013–2026.
 
 ## Körningen
 
@@ -67,16 +62,22 @@ att sparat data inte tyst blir utan PR. Det nyaste mötet hämtas först över
 alla organ. Med två sekunder mellan anropen var poolen ikapp den 24 november
 2026.
 
-Skripten i `.github/nattkorning/` har samma kod som kungsbackakommuns utom
-pushen: där pushar ett eget jobb utan att läsa det hämtade, här pushar
-nattkörningen själv. PR-jobbet och steget Sammanfattning är kopior av
-kungsbackakommuns, och kommentaren vid dem säger var originalet står och,
-för PR-jobbet, varför det skiljer sig.
+### En ny kodversion
 
-En ny version av kommunhandlingar tas in genom att byta commit i
-`kodversion.txt` i en PR. Versionen står inte i workflow-filen, eftersom
-GitHub vägrar en pågående körning att pusha sin gren när workflow-filen på
-main har ändrats under tiden, och körningens arbete då går förlorat.
+Versionen står i `kodversion.txt` och inte i workflow-filen, eftersom GitHub
+vägrar en pågående körning att pusha sin gren när workflow-filen på main
+ändrats under tiden, och körningens arbete då går förlorat. Varje steg i
+kungsbackakommun som ändrar `src/`, beroendena i `pyproject.toml` eller
+[gränssnittet](https://github.com/moggleif/kungsbackakommun/blob/main/docs/03-ARKITEKTUR.md#gränssnittet-mot-datarepon)
+tas in i en egen PR som byter commit där. PR-texten visar att kontrollen är
+grön, [jämförelsen](#jämförelse-med-nuvarande-läge) och en `diff` av varje
+kopia mot originalet vid den nya commiten. Kopiorna är `.github/nattkorning/*.sh`,
+`.github/actions/levande` och steget Sammanfattning; kommentaren i varje kopia
+säger var originalet står och hur det skiljer sig. Steget Grenen och PR-jobbet
+i `nattkorning.yml` jämförs med commiten i sin kommentar. Efter merge körs
+nattkörningen för hand, och en kommentar på PR:en visar att steg 2 kördes och
+att körningens PR bara skrev om filer i `data/` vars dokument fick en ny rad
+i `versioner/` eller som versionens omkonvertering avser.
 
 ### Jämförelse med nuvarande läge
 
@@ -87,8 +88,7 @@ Repot har inga egna tester. Att en ändring inte ändrar något visas så här:
 - **Arbetsflödena:** bygget i kontrollen visar att webbplatsen byggs; den
   publicerade webbplatsens artefakt `github-pages` ger samma tal med samma
   kommandon i den uppackade `artifact.tar`.
-- **Nattkörningen** omfattas inte. Den prövas med en manuell körning som
-  inte ska skriva om befintliga filer under `data/`.
+- **Nattkörningen** omfattas inte. Den prövas som i [En ny kodversion](#en-ny-kodversion).
 
 Kommandona körs från repots rot, i Linux. Avvikelsefilen lämnas tom, så att
 öppna issues inte spelar in.
