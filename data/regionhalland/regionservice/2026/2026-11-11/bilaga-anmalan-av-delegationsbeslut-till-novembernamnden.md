@@ -5,16 +5,16 @@ datum: 2026-11-11
 lopnr: null
 typ: bilaga
 namn: anmalan-av-delegationsbeslut-till-novembernamnden
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-11-11/agenda/anmalan-av-delegationsbeslut-till-novembernamndenpdf-75140
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-11-11/agenda/anmalan-av-delegationsbeslut-till-novembernamndenpdf-47811
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-11-11/agenda/anmalan-av-delegationsbeslut-till-novembernamndenpdf-75140]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-11-11/agenda/anmalan-av-delegationsbeslut-till-novembernamndenpdf-75140?downloadMode=open
-sha256: a6bd250c3c00c1ea527c800742db0eaea12a1edc9c8d94f39d6d031c0e932970
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-11-11/agenda/anmalan-av-delegationsbeslut-till-novembernamndenpdf-47811?downloadMode=open
+sha256: d694cb8807352948f7fd2dfd017648b2b8ce061030dc08f492cccdaca0fb804b
 bytes: 83351
 sidor: 1
-hamtad: 2026-11-17T17:06:03+00:00
-konverterad: 2026-11-17T17:06:06+00:00
-pipeline: kommunhandlingar 0.11.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-01T19:27:42+00:00
+konverterad: 2026-12-01T19:27:45+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok]

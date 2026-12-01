@@ -5,16 +5,16 @@ datum: 2026-11-26
 lopnr: null
 typ: bilaga
 namn: beslutsforslag-riskanalys-infor-intern-kontrollplan-2027
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslutsforslag-riskanalys-infor-intern-kontrollplan-2027pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslutsforslag-riskanalys-infor-intern-kontrollplan-2027pdf-60730
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslutsforslag-riskanalys-infor-intern-kontrollplan-2027pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslutsforslag-riskanalys-infor-intern-kontrollplan-2027pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslutsforslag-riskanalys-infor-intern-kontrollplan-2027pdf-60730?downloadMode=open
 sha256: 345dec6eadcff6932a307fed98b04ab764c728185c1596e52b068581708615dc
 bytes: 106631
 sidor: 2
-hamtad: 2026-11-18T22:52:38+00:00
-konverterad: 2026-11-18T22:52:41+00:00
-pipeline: kommunhandlingar 0.12.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-01T19:27:32+00:00
+konverterad: 2026-12-01T19:27:33+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok]
