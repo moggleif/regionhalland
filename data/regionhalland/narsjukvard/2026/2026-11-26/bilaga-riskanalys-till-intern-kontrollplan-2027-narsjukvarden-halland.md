@@ -5,16 +5,16 @@ datum: 2026-11-26
 lopnr: null
 typ: bilaga
 namn: riskanalys-till-intern-kontrollplan-2027-narsjukvarden-halland
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf?downloadMode=open
-sha256: d8612c9da91777fffd1740c0b86070c6e21766e7ea2deeb85afe25d305c2bfb0
-bytes: 131200
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf?downloadMode=open
+sha256: c1bb17ddb5c41bca380850b7ac22bfdcf6a13ee631d67dbf4204c9367727e7ea
+bytes: 153488
 sidor: 1
-hamtad: 2026-11-18T22:53:06+00:00
-konverterad: 2026-11-18T22:53:07+00:00
-pipeline: kommunhandlingar 0.12.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-03T00:46:22+00:00
+konverterad: 2026-12-03T00:46:24+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok]
@@ -43,7 +43,7 @@ Riskanalys - 2027 (Närsjukvården Halland)
 | Stödprocess | Systematiskt<br>patientsäkerhetsarbete | Risk att utredningar av allvarliga avvikelser inte identifierar Bristande kunskap om händelseanalys hos dem som leder eller deltar i utredningen kan medföra att bakomliggande orsaker till<br>bakomliggande orsaker, vilket kan leda till att dessa inte allvarliga avvikelser inte identifieras. Då riskerar åtgärderna att bli otillräckliga och liknande händelser kan inträffa igen. Enligt Medel Allvarlig<br>åtgärdas regional rutin för utredning av allvarlig vårdskada ska händelseanalys användas vid inträffad eller risk för allvarlig vårdskada. |  |  |  |
 |  | Säkerhet (fysisk säkerhet<br>för medarbetare) | Risk att medarbetare utsätts för hot och våldssituationer Bristande kännedom om rutiner, otillräcklig övning och avsaknad av lokala arbetssätt och interna larm kan försvåra medarbetarnas<br>möjligheter att förebygga och hantera hot och våld Medel Allvarlig |  |  |  |
 |  | Informationssäkerhet | Risk att personuppgifter och andra sekretessbelagda Bristande kunskap, otydliga rutiner eller otillräckliga säkerhetsåtgärder kan medföra att personuppgifter och andra sekretessbelagda<br>uppgifter röjs för obehöriga eller hanteras utan tillräckligt uppgifter blir åtkomliga för obehöriga. Det kan exempelvis ske när datorer lämnas olåsta med SITHS-kortet kvar, handlingar skickas Hög Kännbar<br>skydd till fel mottagare eller uppgifter lämnas ut och bokningar ändras utan tillräcklig identitetskontroll. Det kan leda till intrång i den<br>enskildes integritet och minskat förtroende för verksamheten. |  |  |  |
-|  |  | Risk att medarbetare inte har tillräcklig kunskap om Bristande kunskap och riskmedvetenhet hos medarbetare kan öka sårbarheten för dataintrång och digitala bedrägerier. Det kan<br>dataintrång/bedrägeri exempelvis handla om att öppna skadliga länkar eller bilagor eller att använda arbetsutrustning för privata ändamål på ett sätt som Hög Allvarlig<br>medför säkerhetsrisker. Detta kan leda till att obehöriga får tillgång till känsliga uppgifter, att information går förlorad eller förändras<br>och att verksamhetens IT-system inte kan användas. Följden kan bli störningar i vård och tandvård samt försämrad informations- och<br>patientsäkerhet. |  |  |  |
+|  |  | Risk att medarbetare inte har tillräcklig kunskap om Bristande kunskap och riskmedvetenhet hos medarbetare kan öka sårbarheten för dataintrång och digitala bedrägerier. Det kan<br>dataintrång/bedrägeri exempelvis handla om att öppna skadliga länkar eller bilagor eller att använda arbetsutrustning för privata ändamål på ett sätt som Hög Allvarlig<br>medför säkerhetsrisker. Detta kan leda till att obehöriga får tillgång till känsliga uppgifter, att information går förlorad och att<br>verksamhetens IT-system inte kan användas. Följden kan bli störningar i vård och tandvård samt försämrad informations- och<br>patientsäkerhet. |  |  |  |
 |  | Krisberedskap och kritiska<br>försörjningssystem (gas,<br>vatten, el, ventilation) | Risk att verksamheter inte kan bedriva hälso- och sjukvård Verksamheterna är beroende av fungerande el, vatten, IT och andra kritiska försörjningssystem. Vid avbrott kan vård och tandvård<br>vid kris eller avbrott i kritiska försörjningssystem behöva begränsas eller ställas in. Otillräckliga reservlösningar och bristande planering för samverkan mellan enheter kan försvåra Hög Allvarlig<br>möjligheten att upprätthålla nödvändig vård, med risk för fördröjd behandling och försämrad patientsäkerhet. |  |  |  |
 |  | Kompetensförsörjning<br>(attrahera, rekrytera,<br>introducera,<br>kompetensutveckla och<br>behålla medarbetare och<br>chefer) | Risk att svårigheter att rekrytera och tillgodose Brist på rätt kompetens kan begränsa tillgängligheten, kontinuiteten och möjligheten att utveckla verksamheten. Det kan exempelvis<br>kompetensbehovet begränsar verksamhetens förmåga att försvåra utvecklingen av teamtandvård och möjligheten för patienter att träffa samma läkare över tid på vårdcentralen. Det kan också Medel Allvarlig<br>fullgöra uppdraget leda till fördröjd vård och ökad arbetsbelastning för befintliga medarbetare. |  |  |  |
 |  | Arbetsmiljö och<br>arbetsgivaransvar | Risk att Närsjukvårdens systematiska arbetsmiljöarbete Om arbetsmiljörisker inte identifieras, åtgärdas och följs upp kan brister kvarstå eller återkomma utan att arbetsmiljön förbättras. Det<br>inte leder till förbättringar och lärande gäller exempelvis om resultat från arbetsmiljöronder och medarbetarenkäter inte omsätts i åtgärder eller om åtgärdernas effekt inte Medel Allvarlig<br>utvärderas. Det kan leda till ohälsa, arbetsskador och ökad sjukfrånvaro samt försvåra verksamhetens lärande. |  |  |  |

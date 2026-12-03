@@ -5,16 +5,16 @@ datum: 2025-11-20
 lopnr: null
 typ: bilaga
 namn: inriktningspriser-gymnasieutbildningen-2026-jamforelse
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-kultur-och-skola/mote-2025-11-20/agenda/inriktningspriser-gymnasieutbildningen-2026-jamforelsepdf-47365
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-kultur-och-skola/mote-2025-11-20/agenda/inriktningspriser-gymnasieutbildningen-2026-jamforelsepdf
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-kultur-och-skola/mote-2025-11-20/agenda/inriktningspriser-gymnasieutbildningen-2026-jamforelsepdf-47365]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-kultur-och-skola/mote-2025-11-20/agenda/inriktningspriser-gymnasieutbildningen-2026-jamforelsepdf-47365?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-kultur-och-skola/mote-2025-11-20/agenda/inriktningspriser-gymnasieutbildningen-2026-jamforelsepdf?downloadMode=open
 sha256: 12370c1a355ac25de6c1884bc76a011e30ce721e4c57824bd9cc3c4017d3a58a
 bytes: 89236
 sidor: 1
-hamtad: 2026-11-17T19:49:41+00:00
-konverterad: 2026-11-17T19:49:44+00:00
-pipeline: kommunhandlingar 0.11.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-03T00:47:48+00:00
+konverterad: 2026-12-03T00:47:51+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: text-utan-tabeller
 fel: null
 kvalitet_per_sida: [tabell-osaker]

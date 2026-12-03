@@ -5,15 +5,15 @@ datum: 2026-12-09
 lopnr: null
 typ: bilaga
 namn: valda-ledamoter-och-ersattare-i-regionfullmaktige-2026-12-09
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valda-ledamoter-och-ersattare-i-regionfullmaktige-2026-12-09pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valda-ledamoter-och-ersattare-i-regionfullmaktige-2026-12-09pdf-81559
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valda-ledamoter-och-ersattare-i-regionfullmaktige-2026-12-09pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valda-ledamoter-och-ersattare-i-regionfullmaktige-2026-12-09pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valda-ledamoter-och-ersattare-i-regionfullmaktige-2026-12-09pdf-81559?downloadMode=open
 sha256: ed5fb848b34b83676e245b52919540dd90748e436bbd7ee24c28e7e708453152
 bytes: 103128
 sidor: 2
-hamtad: 2026-12-01T19:27:07+00:00
-konverterad: 2026-12-01T19:27:09+00:00
+hamtad: 2026-12-03T00:45:08+00:00
+konverterad: 2026-12-03T00:45:11+00:00
 pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
