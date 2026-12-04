@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: mal-och-budget-2027-med-planperiod-2028-2031
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/mal-och-budget-2027-med-planperiod-2028-2031pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/mal-och-budget-2027-med-planperiod-2028-2031pdf-27639
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/mal-och-budget-2027-med-planperiod-2028-2031pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/mal-och-budget-2027-med-planperiod-2028-2031pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/mal-och-budget-2027-med-planperiod-2028-2031pdf-27639?downloadMode=open
 sha256: 65f869e4036e0df44b0596601ef1028d63ffe5c15bcfe3dfe2cecfa4e1e56c8c
 bytes: 700101
 sidor: 35
-hamtad: 2026-11-25T11:50:45+00:00
-konverterad: 2026-11-25T11:50:51+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-04T04:01:51+00:00
+konverterad: 2026-12-04T04:01:57+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: text-utan-tabeller
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, tabell-osaker, ok, ok, ok, ok, ok]
