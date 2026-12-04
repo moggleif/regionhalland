@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: manadsrapport-till-och-med-oktober-2026-driftnamnden-hallands-sjukhus
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/manadsrapport-till-och-med-oktober-2026-driftnamnden-hallands-sjukhuspdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/manadsrapport-till-och-med-oktober-2026-driftnamnden-hallands-sjukhuspdf-25619
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/manadsrapport-till-och-med-oktober-2026-driftnamnden-hallands-sjukhuspdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/manadsrapport-till-och-med-oktober-2026-driftnamnden-hallands-sjukhuspdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/manadsrapport-till-och-med-oktober-2026-driftnamnden-hallands-sjukhuspdf-25619?downloadMode=open
 sha256: eb80915f991a895e3a75ddc5e91a20ac65d883335af7c7105a9692449171caab
 bytes: 3965664
 sidor: 36
-hamtad: 2026-11-25T11:50:51+00:00
-konverterad: 2026-11-25T11:50:55+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-04T04:01:57+00:00
+konverterad: 2026-12-04T04:02:04+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: text-utan-tabeller
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok, ok, ok, ok, tabell-osaker, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok]

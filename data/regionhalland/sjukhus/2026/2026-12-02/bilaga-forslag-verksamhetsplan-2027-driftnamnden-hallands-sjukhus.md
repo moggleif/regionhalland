@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: forslag-verksamhetsplan-2027-driftnamnden-hallands-sjukhus
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-verksamhetsplan-2027-driftnamnden-hallands-sjukhuspdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-verksamhetsplan-2027-driftnamnden-hallands-sjukhuspdf-33915
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-verksamhetsplan-2027-driftnamnden-hallands-sjukhuspdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-verksamhetsplan-2027-driftnamnden-hallands-sjukhuspdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-verksamhetsplan-2027-driftnamnden-hallands-sjukhuspdf-33915?downloadMode=open
 sha256: 33828d56742190eff8e909a980e496204610cc3a09080c8061c8367eaa6ef7ee
 bytes: 523814
 sidor: 16
-hamtad: 2026-11-25T11:50:38+00:00
-konverterad: 2026-11-25T11:50:42+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-04T04:01:46+00:00
+konverterad: 2026-12-04T04:01:51+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok]

@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: forslag-internkontrollplan-2027-driftnamnden-hallands-sjukhus
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-internkontrollplan-2027-driftnamnden-hallands-sjukhuspdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-internkontrollplan-2027-driftnamnden-hallands-sjukhuspdf-19284
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-internkontrollplan-2027-driftnamnden-hallands-sjukhuspdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-internkontrollplan-2027-driftnamnden-hallands-sjukhuspdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/forslag-internkontrollplan-2027-driftnamnden-hallands-sjukhuspdf-19284?downloadMode=open
 sha256: f5fd82785847450aaf43b4d4ff33466f747114e1bf1780e5cb964bf36e20763f
 bytes: 301311
 sidor: 8
-hamtad: 2026-11-25T11:50:35+00:00
-konverterad: 2026-11-25T11:50:38+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-04T04:01:44+00:00
+konverterad: 2026-12-04T04:01:46+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok, ok, ok, ok, ok]

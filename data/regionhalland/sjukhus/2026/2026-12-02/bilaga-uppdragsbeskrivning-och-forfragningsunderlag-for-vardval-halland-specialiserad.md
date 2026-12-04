@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: uppdragsbeskrivning-och-forfragningsunderlag-for-vardval-halland-specialiserad
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/uppdragsbeskrivning-och-forfragningsunderlag-for-vardval-halland-specialiserad-oppenvard-2027pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/uppdragsbeskrivning-och-forfragningsunderlag-for-vardval-halland-specialiserad-oppenvard-2027pdf-46778
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/uppdragsbeskrivning-och-forfragningsunderlag-for-vardval-halland-specialiserad-oppenvard-2027pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/uppdragsbeskrivning-och-forfragningsunderlag-for-vardval-halland-specialiserad-oppenvard-2027pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/uppdragsbeskrivning-och-forfragningsunderlag-for-vardval-halland-specialiserad-oppenvard-2027pdf-46778?downloadMode=open
 sha256: 1fc9122e29b3f8dd82a97d8f7bf71e2b1c2fb488621210ae365c60c3468d9f58
 bytes: 1148680
 sidor: 72
-hamtad: 2026-11-25T11:51:21+00:00
-konverterad: 2026-11-25T11:51:30+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-04T04:02:04+00:00
+konverterad: 2026-12-04T04:02:12+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok]
