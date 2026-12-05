@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: svar-pa-initiativarende-redovisning-per-huvudman-av-referenstagning-och
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/gemensam-namnd-for-hemsjukvard-och-hjalpmedel/mote-2026-12-02/agenda/svar-pa-initiativarende-redovisning-per-huvudman-av-referenstagning-och-lamplighetsprovning-vid-rekrytering-inom-vard-och-omsorg-i-hallandpdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/gemensam-namnd-for-hemsjukvard-och-hjalpmedel/mote-2026-12-02/agenda/svar-pa-initiativarende-redovisning-per-huvudman-av-referenstagning-och-lamplighetsprovning-vid-rekrytering-inom-vard-och-omsorg-i-hallandpdf-56968
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/gemensam-namnd-for-hemsjukvard-och-hjalpmedel/mote-2026-12-02/agenda/svar-pa-initiativarende-redovisning-per-huvudman-av-referenstagning-och-lamplighetsprovning-vid-rekrytering-inom-vard-och-omsorg-i-hallandpdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/gemensam-namnd-for-hemsjukvard-och-hjalpmedel/mote-2026-12-02/agenda/svar-pa-initiativarende-redovisning-per-huvudman-av-referenstagning-och-lamplighetsprovning-vid-rekrytering-inom-vard-och-omsorg-i-hallandpdf?downloadMode=open
-sha256: 2cb009f0ccfe7ac1fb9b1adf10d1d419460f4420e0104e45c7bd3fb3e52ccb54
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/gemensam-namnd-for-hemsjukvard-och-hjalpmedel/mote-2026-12-02/agenda/svar-pa-initiativarende-redovisning-per-huvudman-av-referenstagning-och-lamplighetsprovning-vid-rekrytering-inom-vard-och-omsorg-i-hallandpdf-56968?downloadMode=open
+sha256: 51976530e671cade27067868d8f6b0418591030f52a86c97a412febd9e02aac5
 bytes: 123796
 sidor: 3
-hamtad: 2026-11-25T13:41:58+00:00
-konverterad: 2026-11-25T13:42:02+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-05T11:01:43+00:00
+konverterad: 2026-12-05T11:01:44+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok, ok]
