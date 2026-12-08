@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: delegation-2-4-1-4-utnamnande-av-beslutsattestant-och-attestant-av
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2414-utnamnande-av-beslutsattestant-och-attestant-av-operationella-leasingavtal-oktober-2026pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2414-utnamnande-av-beslutsattestant-och-attestant-av-operationella-leasingavtal-oktober-2026pdf-73625
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2414-utnamnande-av-beslutsattestant-och-attestant-av-operationella-leasingavtal-oktober-2026pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2414-utnamnande-av-beslutsattestant-och-attestant-av-operationella-leasingavtal-oktober-2026pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2414-utnamnande-av-beslutsattestant-och-attestant-av-operationella-leasingavtal-oktober-2026pdf-73625?downloadMode=open
 sha256: 83a478de9bd888da364f441ba657f856d4d9c4443a7b0f17e7314dd62998a2f2
 bytes: 180329
 sidor: 2
-hamtad: 2026-11-25T11:50:29+00:00
-konverterad: 2026-11-25T11:50:32+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-08T13:41:05+00:00
+konverterad: 2026-12-08T13:41:06+00:00
+pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok]

@@ -1,0 +1,68 @@
+Område,Verksamhet,Kapitel,Indikator
+Alla,Alla,Medarbetare,"Personalomsättningen (externt och pension) får max
+uppgå till 8,5 %"
+Alla,Alla,Medarbetare,"Sjukfrånvaron får max uppgå till 5,2 %"
+Alla,Alla,Medarbetare,"Kostnad inhyrd personal får max uppgå till 2 % av
+totala personalkostnader"
+Alla,Alla,Medarbetare,Andel övertidsarbete
+Alla,Alla,Medarbetare,Kostnadsutveckling personal
+Alla,Alla,Medarbetare,HME ska uppgå till minst 75
+Alla,Alla,Medarbetare,OSA ska uppgå till minst 62
+Alla,Alla,Ekonomi,Utfall/resultat
+Alla,Alla,Ekonomi,Investeringar
+Alla,Alla,Ekonomi,Kostnadsutveckling
+Alla,Alla,Ekonomi,Intäktsutveckling
+ASH,Ambulans sjukresor,Tillgänglighet,"Prio 1, 95 % inom 20 min"
+ASH,Ambulans sjukresor,Tillgänglighet,"Prio 2, 85 % inom 60 min"
+ASH,Ambulans sjukresor,Tillgänglighet,"Beläggning ambulans ska vara <50 % (andel av drifttid
+i uppdrag)"
+ASH,Ambulans sjukresor,Produktion,Antal ambulansuppdrag
+ASH,Ambulans sjukresor,Produktion,"Linjetrafikens andel av taxitransport över kommungräns
+ska vara minst 20 %"
+ASH,1177 på telefon,Tillgänglighet,Medelväntetid ska maximalt uppgå till 15 min
+ASH,1177 på telefon,Tillgänglighet,Andel besvarade samtal ska uppgå till 85 %
+ASH,1177 på telefon,Produktion,Antal besvarade samtal
+MD,Röntgen,Tillgänglighet,"Väntetid MR, medicinskt prio, inom 60 dagar"
+MD,Röntgen,Tillgänglighet,"Väntetid CT, medicinskt prio, inom 60 dagar"
+MD,Röntgen,Tillgänglighet,"Svar inom mål för SVF-förlopp Bröstcancer, röntgen,
+80-percentil inom 6 dagar"
+MD,Röntgen,Tillgänglighet,"Svar inom mål för SVF-förlopp Prostatacancer, röntgen,
+80-percentil inom 14 dagar"
+MD,Röntgen,Tillgänglighet,"Svar inom mål för SVF-förlopp Tjock- och
+ändtarmscancer, röntgen, 80-percentil inom 10 dagar"
+MD,Röntgen,Produktion,Antal röntgenundersökningar
+MD,"Klinisk kemi och
+transfusionsmedicin",Tillgänglighet,95 % svar inom 1 timme på akuta analyser
+MD,"Klinisk kemi och
+transfusionsmedicin",Produktion,Antal labprover
+MD,"Klinisk mikrobiologi
+och vårdhygien",Tillgänglighet,95 % svar kl 9 dagen efter prov (slutenvård)
+MD,"Klinisk mikrobiologi
+och vårdhygien",Produktion,Antal labprover
+MD,"Klinisk patologi och
+cytologi",Tillgänglighet,"Svar inom mål för SVF-förlopp Bröstcancer, patologi,
+80-percentil inom 9 dagar"
+MD,"Klinisk patologi och
+cytologi",Tillgänglighet,"Svar inom mål för SVF-förlopp Prostatacancer,
+patologi, 80-percentil inom 8 dagar"
+MD,"Klinisk patologi och
+cytologi",Tillgänglighet,"Svar inom mål för SVF-förlopp Tjock- och
+ändtarmscancer, patologi, 80-percentil inom 8 dagar"
+MD,"Klinisk patologi och
+cytologi",Produktion,Antal labprover
+HFS,HFS gemensamt,Produktion,Antal besök öppenvård
+HFS,HFS gemensamt,Produktion,Antal digitala besök
+HFS,Habiliteringen,Tillgänglighet,Nybesök 80 % inom 60 dagar
+HFS,Kommunikation,Tillgänglighet,Nybesök 80 % inom 60 dagar
+HFS,Kommunikation,Tillgänglighet,Återbesök 80 % inom 90 dagar
+HFS,Kvinnohälsovården,Tillgänglighet,"Nybesök 80 % inom 14 dagar (för gravida), KHV"
+HFS,"Ungdoms-
+mottagningen",Tillgänglighet,"Alla besök 70 % inom 14 dagar, UM"
+HFS,"Hjälpmedels-
+centrum",Tillgänglighet,Avhjälpande underhåll 95 % inom tio dagar
+HFS,"Hjälpmedels-
+centrum",Produktion,Antal uthyrda huvudhjälpmedel
+HFS,"Hjälpmedels-
+centrum",Produktion,Antal brukare med hyrda huvudhjälpmedel
+HFS,"Hjälpmedels-
+centrum",Produktion,Antal brukare med nutrition
