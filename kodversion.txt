@@ -1,1 +1,1 @@
-git+https://github.com/moggleif/kungsbackakommun@75f1d875af41159ed6bc4f3b6e0988fe9c7da4f1
+git+https://github.com/moggleif/kungsbackakommun@15ecc309b6e10fab4d4cef7898e5635c1f81e7db

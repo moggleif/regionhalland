@@ -37,6 +37,12 @@ där. Att en ändring inte ändrar något visas med
   varje fullmäktigemöte läggs den nya raden till och de Mediaflow-rader som
   saknar textning läses om. Varför filen skrivs för hand står i
   [ADR-0146](https://github.com/moggleif/regionhalland/pull/102).
+- **`textningar/regionhalland/`** skrivs av kommandot
+  `python -m kommunhandlingar.textning kommuner/regionhalland.toml`, som
+  [Textningarna](https://github.com/moggleif/kungsbackakommun/blob/main/docs/03-ARKITEKTUR.md#textningarna)
+  beskriver (K124, ADR-0148). Det körs när en rad i inspelningsfilen fått
+  en textning eller en ny adress, och resultatet följer med i samma PR.
+  Filerna rättas inte för hand.
 - **`kodversion.txt`** byts som [En ny kodversion](README.md#en-ny-kodversion) beskriver.
 - **Inställningarna** (`kommuner/regionhalland.toml`, `hamtning.toml`) och
   arbetsflödena och mallarna i `.github/` ändras för hand.
