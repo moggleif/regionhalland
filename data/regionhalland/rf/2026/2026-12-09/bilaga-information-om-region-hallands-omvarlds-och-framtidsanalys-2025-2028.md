@@ -5,16 +5,16 @@ datum: 2026-12-09
 lopnr: null
 typ: bilaga
 namn: information-om-region-hallands-omvarlds-och-framtidsanalys-2025-2028
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/information-om-region-hallands-omvarlds-och-framtidsanalys-2025-2028pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/information-om-region-hallands-omvarlds-och-framtidsanalys-2025-2028pdf-44092
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/information-om-region-hallands-omvarlds-och-framtidsanalys-2025-2028pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/information-om-region-hallands-omvarlds-och-framtidsanalys-2025-2028pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/information-om-region-hallands-omvarlds-och-framtidsanalys-2025-2028pdf-44092?downloadMode=open
 sha256: ddc75af2cae97be8d5b673ca9d6ca860137f839da15cd959f7b3c7202055f148
 bytes: 113548
 sidor: 2
-hamtad: 2026-12-01T19:26:04+00:00
-konverterad: 2026-12-01T19:26:05+00:00
-pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-09T05:51:35+00:00
+konverterad: 2026-12-09T05:51:38+00:00
+pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok]

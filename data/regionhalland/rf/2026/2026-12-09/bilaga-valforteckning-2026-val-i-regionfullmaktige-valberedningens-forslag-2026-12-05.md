@@ -5,16 +5,16 @@ datum: 2026-12-09
 lopnr: null
 typ: bilaga
 namn: valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-45612
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-91427
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-45612]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-45612?downloadMode=open
-sha256: 40d62a6432b3a21d0b700f4c1ebab71cd8d015b8c01b4050ffce82261a172c52
-bytes: 662072
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-91427?downloadMode=open
+sha256: af6ecd67e059d8eabf985c8db18bc226f6ca25bc60c19cffeddaa7d2873ef56d
+bytes: 662094
 sidor: 21
-hamtad: 2026-12-05T11:01:32+00:00
-konverterad: 2026-12-05T11:01:37+00:00
-pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-09T05:51:54+00:00
+konverterad: 2026-12-09T05:52:00+00:00
+pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok, ok]
@@ -275,7 +275,7 @@ Mandatperiod: 2027-01-01 – 2030-12-31
 |  | S | Magdalena Streijffert |
 |  | KD | My Clingston |
 | Ersättare | M | Charlotta Jonson |
-|  | C | Anu Majkvist |
+|  | C | Elisabeth Svensson Agerbjer |
 |  | SD | Andreas Havasi |
 |  | V | Lena Ludvigsson |
 |  | M | Dick Andersson |
@@ -492,7 +492,7 @@ Mandatperiod: 2027-01-01 – 2030-12-31
 |  | S | Jessica Eliasson |
 |  | SD | Josefine Hedin |
 |  | S | Vanessa Hernandez |
-|  | M | Sven Palmqvist |
+|  | M | Sven Palmkvist |
 
 <!-- sida 14 -->
 
