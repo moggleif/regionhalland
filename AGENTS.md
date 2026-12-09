@@ -29,6 +29,18 @@ där. Att en ändring inte ändrar något visas med
   bilaga. 1 januari och 31 december är årsmappar och platshållare, inga
   möten, och revisionsrapporterna har inga sammanträden. Filen läses om
   när ett organ får nya möten på sin sida.
+- **`inspelningar/regionhalland.csv`** skrivs för hand ur regionens sida
+  [Direktsändning av regionfullmäktiges möten](https://www.regionhalland.se/demokrati-och-politik/moten-och-handlingar/direktsandning-av-regionfullmaktiges-moten),
+  en rad per inspelning som sidan listar. Kolumnerna är `organ`, `datum`,
+  `plattform` (`youtube` eller `mediaflow`), `adress` som sidan länkar den,
+  `langd` i sekunder och `textning`, båda tomma när källan inte ger dem,
+  och `kalla`. För Mediaflow är längden spelarens `duration` (strömmen, inte
+  mötet) och textningen dess `subtitles`, ur `https://m.mediaflow.com/json/<id>`;
+  YouTube läses inte. En sändning som inte ägt rum skrivs inte in. Efter
+  varje fullmäktigemöte läggs den nya raden till och de Mediaflow-rader som
+  saknar textning läses om. Beslutet är
+  [ADR-0146](https://github.com/moggleif/regionhalland/pull/102) i
+  kungsbackakommuns serie.
 - **`kodversion.txt`** byts som [En ny kodversion](README.md#en-ny-kodversion) beskriver.
 - **Inställningarna** (`kommuner/regionhalland.toml`, `hamtning.toml`) och
   arbetsflödena och mallarna i `.github/` ändras för hand.
