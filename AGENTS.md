@@ -31,16 +31,12 @@ där. Att en ändring inte ändrar något visas med
   när ett organ får nya möten på sin sida.
 - **`inspelningar/regionhalland.csv`** skrivs för hand ur regionens sida
   [Direktsändning av regionfullmäktiges möten](https://www.regionhalland.se/demokrati-och-politik/moten-och-handlingar/direktsandning-av-regionfullmaktiges-moten),
-  en rad per inspelning som sidan listar. Kolumnerna är `organ`, `datum`,
-  `plattform` (`youtube` eller `mediaflow`), `adress` som sidan länkar den,
-  `langd` i sekunder och `textning`, båda tomma när källan inte ger dem,
-  och `kalla`. För Mediaflow är längden spelarens `duration` (strömmen, inte
-  mötet) och textningen dess `subtitles`, ur `https://m.mediaflow.com/json/<id>`;
-  YouTube läses inte. En sändning som inte ägt rum skrivs inte in. Efter
+  i formatet i kungsbackakommuns
+  [Inspelningarna](https://github.com/moggleif/kungsbackakommun/blob/main/docs/03-ARKITEKTUR.md#inspelningarna)
+  (K123, ADR-0147), och sammanträdets sida länkar inspelningen. Efter
   varje fullmäktigemöte läggs den nya raden till och de Mediaflow-rader som
-  saknar textning läses om. Beslutet är
-  [ADR-0146](https://github.com/moggleif/regionhalland/pull/102) i
-  kungsbackakommuns serie.
+  saknar textning läses om. Varför filen skrivs för hand står i
+  [ADR-0146](https://github.com/moggleif/regionhalland/pull/102).
 - **`kodversion.txt`** byts som [En ny kodversion](README.md#en-ny-kodversion) beskriver.
 - **Inställningarna** (`kommuner/regionhalland.toml`, `hamtning.toml`) och
   arbetsflödena och mallarna i `.github/` ändras för hand.
