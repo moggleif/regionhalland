@@ -5,16 +5,16 @@ datum: 2026-11-25
 lopnr: null
 typ: bilaga
 namn: kamerabevakning-i-region-halland
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionstyrelsen/mote-2026-11-25/agenda/kamerabevakning-i-region-hallandpdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionstyrelsen/mote-2026-11-25/agenda/kamerabevakning-i-region-hallandpdf-94094
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/regionstyrelsen/mote-2026-11-25/agenda/kamerabevakning-i-region-hallandpdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionstyrelsen/mote-2026-11-25/agenda/kamerabevakning-i-region-hallandpdf?downloadMode=open
-sha256: d05da32be5e1f0728ccc23113c493a81e524da41278d0041d072767e60d6065c
-bytes: 147767
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionstyrelsen/mote-2026-11-25/agenda/kamerabevakning-i-region-hallandpdf-94094?downloadMode=open
+sha256: e3d048ff627d1bd914e2b3882d5fc95dc106d6d2122a8b59cac6e0e0c9732c6e
+bytes: 149154
 sidor: 4
-hamtad: 2026-11-18T10:48:07+00:00
-konverterad: 2026-11-18T10:48:10+00:00
-pipeline: kommunhandlingar 0.12.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-09T15:05:14+00:00
+konverterad: 2026-12-09T15:05:17+00:00
+pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok, ok, ok]
@@ -37,6 +37,8 @@ Syfte                             Referenser
 Relaterad styrning                Uppdaterat från föregående version
 Definitioner och förkortningar
 Roller och ansvar
+
+Riktlinjen är fastställd av regionstyrelsen 2026-11-25, diarienummer RS261419.
 
 Sammanfattning
 Riktlinjen sätter ramar och principer för hur kamerabevakning ska utredas, implementeras
@@ -72,9 +74,6 @@ följer GDPR.
 GDPR: General Data Protection Regulation, EU-förordning som i svensk lag benämns
 dataskyddsförordningen.
 
-DPIA: Data Protection Impact Assessment, avser konsekvensbedömning avseende
-dataskydd i enlighet med GDPR.
-
 [[ORHDocumentType]]: [[Title]]                        Sida 1 av 4
 Fastställd av: [[ORHApprovedRole]], Fastställt: [[ODMApproved]]
 Huvudförfattare: [[ORHDocumentIssuer]]
@@ -82,6 +81,9 @@ Huvudförfattare: [[ORHDocumentIssuer]]
 <!-- sida 2 -->
 
 Gäller för: [[ORHAppliesToOrganizationMulti]]
+
+DPIA: Data Protection Impact Assessment, avser konsekvensbedömning avseende
+dataskydd i enlighet med GDPR.
 
 KbL: Kamerabevakningslagen (2018:1200)
 
@@ -124,13 +126,10 @@ den dagliga efterlevnaden.
 åtgärder enligt gällande rutin för utredning av kamerabevakning. Kostnaderna
 belastar den verksamhet som äger behovet om inget annat framgår av annan
 styrning.
-
 •  Upphört behov: Verksamheten ansvarar för att kontinuerligt utvärdera om syftet med
 kamerabevakningen kvarstår. Om behovet har upphört eller om förutsättningarna för
 bevakningen förändrats på ett sätt som gör den obehövlig, ska verksamheten inleda
 en process för att avsluta bevakningen.
-•  Underlag: Sammanställer nödvändiga underlag för ett ärende om kamerabevakning,
-inklusive konsekvensbedömningar (DPIA), med stöd från relevanta funktioner.
 
 [[ORHDocumentType]]: [[Title]]                        Sida 2 av 4
 Fastställd av: [[ORHApprovedRole]], Fastställt: [[ODMApproved]]
@@ -139,6 +138,9 @@ Huvudförfattare: [[ORHDocumentIssuer]]
 <!-- sida 3 -->
 
 Gäller för: [[ORHAppliesToOrganizationMulti]]
+
+•  Underlag: Sammanställer nödvändiga underlag för ett ärende om kamerabevakning,
+inklusive konsekvensbedömningar (DPIA), med stöd från relevanta funktioner.
 
 •  Arbetsrättsliga frågor: Ansvarar för att inhämta utlåtande från skyddsombud eller
 arbetstagarorganisation om bevakningen sker på en arbetsplats (enligt MBL). Innan
@@ -166,11 +168,11 @@ kamerabevakningslagen och GDPR.
 
 •  Uppföljning: Kan genomföra stickprovskontroller för att säkerställa enhetlig,
 ändamålsenlig och rättssäker hantering i enlighet med aktuell styrning.
-
 Regionfastigheter vid regionkontoret
 Regionfastigheter ansvarar för den fysiska och tekniska implementeringen av
 kamerabevakning i regionens lokaler, i samverkan med berörda verksamheter och
 förvaltningar.
+
 IT- och digitaliseringsavdelningen (ITD) vid regionkontoret
 ITD ansvarar för digital infrastruktur och säkerhet kring kamerabevakning, inklusive lagring,
 åtkomst och gallring av material, i enlighet med gällande lagstiftning och regionens
@@ -181,13 +183,9 @@ Hantering av material och åtkomst
 Lagring och gallring
 För att säkerställa efterlevnad av principen om lagringsminimering enligt GDPR gäller
 följande:
-
 •  Gallringstid: Som utgångspunkt gäller en regiongemensam gallringstid i enlighet med
 regionstyrelsens informationshanteringsplan. Efter denna tid ska materialet
 automatiskt eller manuellt gallras (förstöras).
-•  Lokala anpassningar: Respektive förvaltning kan besluta om annan lagringstid i sin
-informationshanteringsplan om det finns särskilda behov eller lagkrav som motiverar
-det.
 
 [[ORHDocumentType]]: [[Title]]                        Sida 3 av 4
 Fastställd av: [[ORHApprovedRole]], Fastställt: [[ODMApproved]]
@@ -196,6 +194,10 @@ Huvudförfattare: [[ORHDocumentIssuer]]
 <!-- sida 4 -->
 
 Gäller för: [[ORHAppliesToOrganizationMulti]]
+
+•  Lokala anpassningar: Respektive förvaltning kan besluta om annan lagringstid i sin
+informationshanteringsplan om det finns särskilda behov eller lagkrav som motiverar
+det.
 
 Åtkomst till kameramaterial
 För att balansera informationssäkerhet mot behovet av redundans gäller följande

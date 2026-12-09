@@ -5,16 +5,16 @@ datum: 2026-11-26
 lopnr: null
 typ: bilaga
 namn: riskanalys-till-intern-kontrollplan-2027-narsjukvarden-halland
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf
-tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf]
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf-14045
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf, meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/protocol/riskanalys-till-intern-kontrollplan-2027-narsjukvarden-hallandpdf-14045?downloadMode=open
 sha256: c1bb17ddb5c41bca380850b7ac22bfdcf6a13ee631d67dbf4204c9367727e7ea
 bytes: 153488
 sidor: 1
-hamtad: 2026-12-03T00:46:22+00:00
-konverterad: 2026-12-03T00:46:24+00:00
-pipeline: kommunhandlingar 0.20.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-09T15:05:10+00:00
+konverterad: 2026-12-09T15:05:12+00:00
+pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok]
