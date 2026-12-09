@@ -40,8 +40,8 @@ Uppmätt 2026-11-15: **17 publika organ**, vars sidor listar alla möten
 2013–2027, också kommande; regionstyrelsens utskott har ingen egen sida.
 **Mötets sida** har kallelsen, protokollet och, under varje ärendepunkt, en
 PDF per bilaga; zip-paketen läses inte. **Samlingsmöten** rymmer flera
-sammanträdens filer, och datumet läses då ur filnamnet; de står i
-inställningsfilen, med skälet för varje möte som inte ger någon kandidat.
+sammanträdens filer, och datumet läses då ur filnamnet; en fil utan datum
+står som saknad. Samlingsmötena och skälet för vart och ett står i inställningsfilen.
 **`robots.txt`** stänger bara `/admin`. Den första upptäckten gav 20 632
 filer: 804 protokoll, 742 kallelser och 19 086 bilagor, 2013–2026.
 
