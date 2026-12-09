@@ -22,6 +22,13 @@ där. Att en ändring inte ändrar något visas med
   [K34](https://github.com/moggleif/kungsbackakommun/blob/main/docs/02-KRAV.md#k34--dokument-granskas-för-hand-och-granskningen-står-kvar).
 - **Spårfilerna** skrivs för hand, som [Sidorna över tid](README.md#sidorna-över-tid)
   beskriver, och [TACKNING.md](TACKNING.md) följer med i samma ändring.
+- **`kalender/regionhalland.csv`** skrivs för hand som Kungsbackas
+  [kalender](https://github.com/moggleif/kungsbackakommun/blob/main/docs/03-ARKITEKTUR.md#kalendern):
+  från 2026 ur organens sidor, med tid och plats, och 2024–2025 en rad per
+  mapp i poolen, med mötets protokoll som källa, också när det ligger som
+  bilaga. 1 januari och 31 december är årsmappar och platshållare, inga
+  möten, och revisionsrapporterna har inga sammanträden. Filen läses om
+  när ett organ får nya möten på sin sida.
 - **`kodversion.txt`** byts som [En ny kodversion](README.md#en-ny-kodversion) beskriver.
 - **Inställningarna** (`kommuner/regionhalland.toml`, `hamtning.toml`) och
   arbetsflödena och mallarna i `.github/` ändras för hand.
