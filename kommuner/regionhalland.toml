@@ -118,12 +118,12 @@ samlingsmoten = [
   "https://politik.regionhalland.se/committees/regionstyrelsen/mote-2016-01-01",
   "https://politik.regionhalland.se/committees/regionstyrelsen/mote-2017-01-01",
   # Mötets enda fil är plattformens manual, utan datum. Den står som saknad
-  # bilaga. Utan raden skulle manualen hämtas som en bilaga daterad
-  # 1 januari 2020.
+  # bilaga. Utan raden skulle manualen hämtas, omärkt, och 1 januari 2020
+  # räknas som ett sammanträde.
   "https://politik.regionhalland.se/committees/driftnamnden-kultur-och-skola-1/mote-2020-01-01",
   # Fem revisionsrapporter utan datum i filnamnet. De står som saknade
-  # bilagor. Utan raden skulle de hämtas som bilagor med ett påhittat
-  # datum, 1 januari 2022.
+  # bilagor. Utan raden skulle de hämtas, omärkta, och 1 januari 2022
+  # räknas som ett sammanträde.
   "https://politik.regionhalland.se/committees/revisionsrapporter/mote-2022-01-01",
   # Revisorernas äldre adress, länkad från revisionens organsida. En fil
   # får ett datum ur filnamnet; elva rapporter och protokoll saknar det och

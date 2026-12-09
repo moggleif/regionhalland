@@ -41,7 +41,7 @@ Uppmätt 2026-11-15: **17 publika organ**, vars sidor listar alla möten
 **Mötets sida** har kallelsen, protokollet och, under varje ärendepunkt, en
 PDF per bilaga; zip-paketen läses inte. **Samlingsmöten** rymmer flera
 sammanträdens filer, och datumet läses då ur filnamnet; en fil utan datum
-står som saknad. De står i inställningsfilen, med varje mötes skäl.
+står som saknad. Samlingsmötena och skälet för vart och ett står i inställningsfilen.
 **`robots.txt`** stänger bara `/admin`. Den första upptäckten gav 20 632
 filer: 804 protokoll, 742 kallelser och 19 086 bilagor, 2013–2026.
 
