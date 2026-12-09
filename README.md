@@ -22,7 +22,7 @@ mer generell; här skrivs ingen egen kod.
 | `hamtning.toml`                     | User-Agent och intervall mellan anropen.                    |
 | `data/regionhalland/`               | Dokumenten, ett per fil i källan, skrivna av nattkörningen. |
 | `versioner/regionhalland.csv`       | Varje ny version av ett dokument, skriven av nattkörningen. |
-| `mal/`, `uppfoljningar/` och spåren | Sidorna över tid, skrivna för hand ur handlingarna (nedan). Kalendern, `kalender/`, skrivs också för hand (AGENTS.md). |
+| `mal/`, `uppfoljningar/` och spåren | Sidorna över tid, skrivna för hand ur handlingarna (nedan). Kalendern, `kalender/`, och fullmäktiges inspelningar, `inspelningar/`, skrivs också för hand (AGENTS.md). |
 | `kodversion.txt`                    | Versionen av kommunhandlingar som alla körningar använder.  |
 | `.github/workflows/nattkorning.yml` | Nattkörningen, varje natt 01:41 UTC och vid manuell start.  |
 | `.github/nattkorning/`              | Nattkörningens delar och incheckning, som skript.           |
