@@ -5,15 +5,15 @@ datum: 2026-12-09
 lopnr: null
 typ: bilaga
 namn: valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-91427
-tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-45612]
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-45612, meetingsplus:/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-91427]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf-91427?downloadMode=open
-sha256: af6ecd67e059d8eabf985c8db18bc226f6ca25bc60c19cffeddaa7d2873ef56d
-bytes: 662094
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/regionfullmaktige/mote-2026-12-09/agenda/valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05pdf?downloadMode=open
+sha256: c0876f17560ffde6fe8c1aa8a3cbf1f03e74dbed9fdd5616aef71c82cc64f8e4
+bytes: 662194
 sidor: 21
-hamtad: 2026-12-09T04:11:57+00:00
-konverterad: 2026-12-09T04:12:01+00:00
+hamtad: 2026-12-09T15:05:04+00:00
+konverterad: 2026-12-09T15:05:10+00:00
 pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
@@ -509,7 +509,7 @@ Mandatperiod: 2027-01-01 – 2030-12-31
 
 [Tabell 14-1](bilaga-valforteckning-2026-val-i-regionfullmaktige-valberedningens-forslag-2026-12-05.tabeller/14-1.csv)
 
-| Ledamöter: | M | My Clingston |
+| Ledamöter: | KD | My Clingston |
 | --- | --- | --- |
 |  | S | Per Svensson |
 | Ersättare: | KD | Bengt Kjellgren |
@@ -643,7 +643,7 @@ Samordningsförbundet i Halland, Medlemssamråd
 Antal ledamöter: 1
 Mandatperiod: 2027-01-01 – 2030-12-31
 
-Representant              Nominering saknas
+Representant       KD     My Clingston
 
 Krösatågen AB, styrelse
 Antal ledamöter: 1 + 1
