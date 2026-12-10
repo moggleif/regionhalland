@@ -5,20 +5,20 @@ datum: 2026-11-26
 lopnr: null
 typ: bilaga
 namn: beslut-om-avveckling-av-verksamheten-i-spenshult-halmstad-kommun-hallands-lan
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslut-om-avveckling-av-verksamheten-i-spenshult-halmstad-kommun-hallands-lan-gd0682026pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslut-om-avveckling-av-verksamheten-i-spenshult-halmstad-kommun-hallands-lan-gd-068-2026pdf
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslut-om-avveckling-av-verksamheten-i-spenshult-halmstad-kommun-hallands-lan-gd0682026pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslut-om-avveckling-av-verksamheten-i-spenshult-halmstad-kommun-hallands-lan-gd0682026pdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-narsjukvard/mote-2026-11-26/agenda/beslut-om-avveckling-av-verksamheten-i-spenshult-halmstad-kommun-hallands-lan-gd-068-2026pdf?downloadMode=open
 sha256: 535a162e1ea7cbcc2ab27f60206ad8a2f22d02151b4e6ab5dfacb7721e3d49a3
 bytes: 18921
 sidor: 2
-hamtad: 2026-11-18T22:52:32+00:00
-konverterad: 2026-11-18T22:52:35+00:00
-pipeline: kommunhandlingar 0.12.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-10T17:14:56+00:00
+konverterad: 2026-12-10T17:14:58+00:00
+pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok]
-tal_obekraftade: []
+tal_obekraftade: [1]
 figurer: []
 tolkade: []
 granskad: null
@@ -70,19 +70,12 @@ administrativa lokalerna i Spenshult innebär att uppsägning måste ske senast
 den 31 oktober 2026 med avflyttning senast den 31 juli 2027.
 
 I närtid går utvecklingen bland annat mot sammanhållna center,
-5             boendetransformation (där lägenheter avvecklas till fördel för kollektiva
-1
-0
-6-
+boendetransformation (där lägenheter avvecklas till fördel för kollektiva
 anläggningsboenden) och ett ökande fokus på inreseorter och gränsnära
-4-
-2
-0
-2
+
 1
-D
-ry
-tS                                                                    1
+
+StyrD1 2024-06-15
 
 <!-- sida 2 -->
 
