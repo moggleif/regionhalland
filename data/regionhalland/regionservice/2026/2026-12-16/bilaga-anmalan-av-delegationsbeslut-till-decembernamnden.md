@@ -5,15 +5,15 @@ datum: 2026-12-16
 lopnr: null
 typ: bilaga
 namn: anmalan-av-delegationsbeslut-till-decembernamnden
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/anmalan-av-delegationsbeslut-till-decembernamndenpdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/anmalan-av-delegationsbeslut-till-decembernamndenpdf-73727
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/anmalan-av-delegationsbeslut-till-decembernamndenpdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/anmalan-av-delegationsbeslut-till-decembernamndenpdf?downloadMode=open
-sha256: 5d7db5d894bf71587271012c1989847dd7cd070ad27432a493273a8258abaed9
-bytes: 157399
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/anmalan-av-delegationsbeslut-till-decembernamndenpdf-73727?downloadMode=open
+sha256: c34a54237671e0760bd68e39e2571040da2c437cc5085e19ce8b23b00eed9055
+bytes: 165253
 sidor: 4
-hamtad: 2026-12-09T04:11:14+00:00
-konverterad: 2026-12-09T04:11:17+00:00
+hamtad: 2026-12-11T18:21:26+00:00
+konverterad: 2026-12-11T18:21:30+00:00
 pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
@@ -57,7 +57,7 @@ Nedan redovisar de delegationsbeslut som är tagna och som inte har redovisats f
 | 2026-11-06 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Securitas Technology – Serviceavtal<br>brandlarmanläggning Folktandvården<br>Getinge | Områdeschef Teknik och<br>Fastighet |
 | 2026-11-09 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Securitas Technology – Serviceavtal<br>brandlarmanläggning Vårdcentralen Nyhem | Områdeschef Teknik och<br>Fastighet |
 | 2026-11-09 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Securitas Technology – Serviceavtal<br>brandlarmanläggning Vårdcentralen Torup | Områdeschef Teknik och<br>Fastighet |
-| 2026-11-16 | RS251433 | Upphandling över<br>direktupphandlingsgränsen | Presto AB - Skötsel och underhåll av<br>brandskydds-utrustning, förlängning avtal | Förvaltningschef |
+| 2026-11-16 | RS251433 | Upphandling över<br>direktupphandlingsgränsen | Presto AB - Skötsel och underhåll av<br>brandskyddsutrustning, förlängning avtal | Förvaltningschef |
 | 2026-11-16 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Securitas Technology – Serviceavtal<br>brandlarmanläggning Vårdcentralen<br>Andersberg | Områdeschef Teknik och<br>Fastighet |
 | 2026-11-16 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Securitas Technology – Serviceavtal<br>brandlarmanläggning Vårdcentralen Västra<br>Vall | Områdeschef Teknik och<br>Fastighet |
 | 2026-11-16 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Securitas Technology – Serviceavtal<br>brandlarmanläggning Borgen (Regionens<br>hus) | Områdeschef Teknik och<br>Fastighet |
@@ -74,6 +74,10 @@ Nedan redovisar de delegationsbeslut som är tagna och som inte har redovisats f
 | 2026-11-27 | DNRGS260068-2 | Avslag utlämnande allmän<br>handling | Avslag på utlämnande av allmän handling<br>rörande sammanställning av uppgifter inom<br>Löne- och personalservice | HR- och stabschef |
 | 2026-12-01 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Svensk Vattenbehandling AB – serviceavtal<br>vattenreningsanläggning för kyl och<br>värmesystem | Områdeschef Teknik och<br>Fastighet |
 | 2026-12-02 | RS261405 | Upphandling över<br>direktupphandlingsgränsen | AB Halmstad kylteknik – Skötsel och<br>kylkontroll av kyl- och<br>värmepumpsanläggningar | Förvaltningschef |
+| 2026-12-09 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Protectum Sverige AB – Serviceavtal<br>brandlarmanläggning Katrinebergs<br>folkhögskola | Områdeschef Teknik och<br>Fastighet |
+| 2026-12-09 | DNRGS260014 | Upphandling under<br>direktupphandlingsgränsen | Atlas Copco Compressor AB – Serviceavtal<br>kompressorcentraler. | Områdeschef Teknik och<br>Fastighet |
+| 2026-12-10 | DNRGS260018 | Beslut på delegation<br>avseende dataskydd | Tecknande av personuppgiftsbiträdesavtal | IT-och<br>digitaliseringsdirektör |
+| 2026-12-10 | DNRGS260018 | Beslut på delegation<br>avseende dataskydd | Tecknande av personuppgiftsbiträdesavtal,<br>uppdaterad underbiträdeslista | Dataskyddspecialist |
 
 <!-- sida 2 -->
 
