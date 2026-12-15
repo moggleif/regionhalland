@@ -5,15 +5,15 @@ datum: 2026-12-16
 lopnr: null
 typ: kallelse
 namn: null
-kallnyckel: meetingsplus:/committees/patientnamnden-halland/mote-2026-12-16/agenda/kallelse-patientnamnden-halland-2026-12-16pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/committees/patientnamnden-halland/mote-2026-12-16/agenda/kallelse-andrad-patientnamnden-halland-2026-12-16pdf
+tidigare_kallnycklar: [meetingsplus:/committees/patientnamnden-halland/mote-2026-12-16/agenda/kallelse-patientnamnden-halland-2026-12-16pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/committees/patientnamnden-halland/mote-2026-12-16/agenda/kallelse-patientnamnden-halland-2026-12-16pdf?downloadMode=open
-sha256: 38b9a9d562723e72cab6a82de6660da9f2662ea8d71817926cac797c7c2c016b
-bytes: 334825
+kalla_url: https://politik.regionhalland.se/committees/patientnamnden-halland/mote-2026-12-16/agenda/kallelse-andrad-patientnamnden-halland-2026-12-16pdf?downloadMode=open
+sha256: fc752938c8d66af5f632c7128dd74d21efe245f61f7da0bc49aca3b827f4e16f
+bytes: 336076
 sidor: 6
-hamtad: 2026-12-09T15:02:28+00:00
-konverterad: 2026-12-09T15:02:30+00:00
+hamtad: 2026-12-15T22:10:13+00:00
+konverterad: 2026-12-15T22:10:15+00:00
 pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
@@ -57,7 +57,7 @@ Sofie Strandberg (SD)
 Ingrid Hedström (L)
 Irene Rosberg (S)
 Göran Paulsson (M)
-Annette Nordén (SD)
+Annette Nordén (-)
 Gunilla Ritterbex Holmgren (C)
 Boel Östling Lindstrand (SD)
 
@@ -108,7 +108,7 @@ Anmälningar
 • PnH260001-18 Regionfullmäktige §112 Beslut om Region Hallands
 uppföljningsrapport 2 2026
 • PnH260058-6 Regionfullmäktige 2026-11-18,m §135, Beslut om mål
-och budget 2027 med planperiod 2028–2031
+och budget 2027 med planperiod 2028-2031
 • PnH260002-8 RS §189 - Revidering av regionstyrelsens
 delegationsordning, version 8.0
 • PnH260002-7 RS §183 - Beslut gällande Riktlinje för
@@ -167,7 +167,7 @@ Beslutsunderlag
 Expedieras till
 Expedieras inte.
 
-Paus kl.09:15-09:45
+Paus  kl.09:15-09:45
 
 Sida 3 av 6
 
@@ -180,24 +180,24 @@ Kallelse/föredragningslista
 kl.09:45
 registrerade patientärenden 2026
 PnH262390
-
 Förslag till beslut
 1\. Patientnämnden Halland har tagit del av redovisningen.
 2\. Patientnämnden Halland ger Patientnämndens kansli i uppdrag att
 återkomma till nämnden avseende den möjliga trenden.
+
 Sammanfattning
 Syftet med rapporten är att ge nämnden insyn i registrerade patientärenden
 för att kunna synliggöra hinder, möjligheter, förbättringsåtgärder och
-
 iakttagelser som kan ha en inverkan på patientsäkerhet och möjlig
 kvalitetsutveckling av vården utifrån patienternas perspektiv.
+
 Beslutsunderlag
 • Beslutsförslag, Redovisning av iakttagelser från registrerade
-patientärenden 2026
-
+patientärenden, kvartal 3, 2026
 • Redovisning av iakttagelser från registrerade patientärenden
 
 Expedieras till
+
 Expedieras inte.
 
 8\.    Redovisning av ärenden avseende ME/CFS    Cecilia Hasselgren
@@ -207,19 +207,19 @@ Förslag till beslut
 1\. Patientnämnden Halland noterar slutsatserna i rapporten.
 2\. Patientnämnden Halland ger Patientnämndens presidium i uppdrag
 att genomföra en dialog med RME Halland om rapporten under
-
 2027\.
+
 Sammanfattning
 Patienters och närståendes synpunkter och klagomål på hälso- och
 sjukvården kan bidra till att verksamheter identifierar brister och
 utvecklingsområden. Detta kan i sin tur leda till åtgärder som stärker
 patientsäkerheten, utvecklar verksamheten och förbättrar vården för den
-
 enskilda patienten.
 
 Under perioden 2024–2026 (fram till 30 oktober 2026) avslutade
 Patientnämnden Halland totalt 4 377 ärenden, varav 35 (0,8 %) avsåg
 synpunkter och klagomål relaterade till ME/CFS (myalgisk
+
 encefalomyelit/kroniskt trötthetssyndrom).
 
 I rapporten framkommer att patienter har upplevt brister i tillgången till vård
@@ -235,7 +235,6 @@ Kallelse/föredragningslista
 
 Beslutsunderlag
 • Beslutsförslag redovisning av ärenden avseende ME och CFS
-
 • Redovisning av ärenden avseende ME_CFS. 2024-01-01-2026-10-31
 
 Expedieras till
@@ -259,11 +258,12 @@ patientnämndens kansli i uppdrag att arbeta fram ett förslag till
 verksamhetsplan med tillhörande budget inför verksamhetsår 2027.
 
 Vid sammanträdet har nämnden att besluta om framtagen verksamhetsplan
+
 och budget.
 Beslutsunderlag
 • Beslutsförslag, verksamhetsplan och budget 2027
-
 • Verksamhetsplan 2027
+
 • §38 PNH Inför framtagande av verksamhetsplan och budget 2027
 • §32 PNH Dialog om verksamhetsplan och budget 2027
 • Verksamhetsplan 2026 (PnH250927-7)
@@ -276,7 +276,6 @@ Kommunfullmäktige i Hylte kommun
 Kommunfullmäktige i Falkenbergs kommun
 Kommunfullmäktige i Laholms kommun
 Kommunfullmäktige i Varbergs kommun
-
 Kommunfullmäktige i Kungsbacka kommun
 
 Sida 5 av 6
@@ -305,14 +304,14 @@ verksamhet som nämnden bedriver och som ligger inom nämndens
 ansvarsområde. Riskanalysen har presenterats för nämnden, och utifrån
 denna har dialog kring innehåll och prioritering genomförts vid nämndens
 sammanträde den 28 oktober 2026. Utifrån genomförd dialog har
-
 patientnämndens kansli tagit fram ett förslag till intern kontrollplan för
+
 verksamhetsår 2027.
 
 Vid sammanträdet har nämnden att besluta om framtagen intern kontrollplan.
 Beslutsunderlag
-
 • Beslutsförslag, internkontroll plan 2027
+
 • Internkontrollplan 2027 (Patientnamnden)
 • §39 PNH Inför framtagande av intern kontrollplan 2027
 • Riskanalys 2027
