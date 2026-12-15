@@ -5,15 +5,15 @@ datum: 2026-12-16
 lopnr: null
 typ: bilaga
 namn: beslutsforslag-sammantradesdatum-2027
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-sammantradesdatum-2027pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-sammantradesdatum-2027pdf-20223
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-sammantradesdatum-2027pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-sammantradesdatum-2027pdf?downloadMode=open
-sha256: c8ffaa748a10b98ea35e2abce99ddea42b9a2e955a97c3774d63afd2f8986083
-bytes: 116215
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-sammantradesdatum-2027pdf-20223?downloadMode=open
+sha256: 955cb3817999fac82c11a3ed36c0d65f0d6d5847ea611943d439846658c4ba8d
+bytes: 116536
 sidor: 2
-hamtad: 2026-12-09T04:11:21+00:00
-konverterad: 2026-12-09T04:11:24+00:00
+hamtad: 2026-12-15T22:09:03+00:00
+konverterad: 2026-12-15T22:09:06+00:00
 pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
@@ -31,7 +31,7 @@ granskad: null
 Regionservice                         Beslutsförslag
 Susanne Hellsten
 Samordnare                            Datum      Diarienummer
-2026-12-07 DNRGS260066
+2026-12-08 DNRGS260066
 
 Driftnämnden Regionservice
 
@@ -76,9 +76,9 @@ heldagarna kommer kombineras med studiebesök i nämndens verksamheter.
 
 Barnkonsekvens- och jämställdhetsanalys
 
-Förvaltningen bedömer att beslutet att godkänna månadsrapporten inte
-påverkar personer i olika åldrar eller utifrån könstillhörighet. Effekten bedöms
-vara likvärdig för samtliga grupper.
+Förvaltningen bedömer att beslutet om sammanträdestider inte påverkar
+personer i olika åldrar eller utifrån könstillhörighet. Effekten bedöms vara
+likvärdig för samtliga grupper.
 
 Ekonomiska  konsekvenser av beslutet
 

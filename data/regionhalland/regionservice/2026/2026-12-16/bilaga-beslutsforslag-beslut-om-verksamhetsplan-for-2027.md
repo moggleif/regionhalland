@@ -5,15 +5,15 @@ datum: 2026-12-16
 lopnr: null
 typ: bilaga
 namn: beslutsforslag-beslut-om-verksamhetsplan-for-2027
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-beslut-om-verksamhetsplan-for-2027pdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-beslut-om-verksamhetsplan-for-2027pdf-54668
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-beslut-om-verksamhetsplan-for-2027pdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-beslut-om-verksamhetsplan-for-2027pdf?downloadMode=open
-sha256: 2a0141f386fb89faf687fa57b44125d78c938e098f9da302f01a35624c65ed6f
-bytes: 119131
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-regionservice/mote-2026-12-16/agenda/beslutsforslag-beslut-om-verksamhetsplan-for-2027pdf-54668?downloadMode=open
+sha256: b692c63688a32e60d5a125b026e5e1b18ad7df1bcdc63db5305e15d17b303c4a
+bytes: 119180
 sidor: 2
-hamtad: 2026-12-09T04:11:19+00:00
-konverterad: 2026-12-09T04:11:21+00:00
+hamtad: 2026-12-15T22:09:00+00:00
+konverterad: 2026-12-15T22:09:03+00:00
 pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
@@ -35,7 +35,7 @@ Samordnare                            Datum      Diarienummer
 
 Driftnämnden Regionservice
 
-Beslut om  verksamhetsplan    för 2027
+Beslutsförslag  - Beslut om verksamhetsplan    för 2027
 
 Förslag till beslut
 
