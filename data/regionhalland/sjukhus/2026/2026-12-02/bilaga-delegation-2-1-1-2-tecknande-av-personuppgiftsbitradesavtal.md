@@ -5,16 +5,16 @@ datum: 2026-12-02
 lopnr: null
 typ: bilaga
 namn: delegation-2-1-1-2-tecknande-av-personuppgiftsbitradesavtal
-kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2112-tecknande-av-personuppgiftsbitradesavtalpdf
-tidigare_kallnycklar: []
+kallnyckel: meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2112-tecknande-av-personuppgiftsbitradesavtalpdf-90998
+tidigare_kallnycklar: [meetingsplus:/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2112-tecknande-av-personuppgiftsbitradesavtalpdf]
 arenden: null
-kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2112-tecknande-av-personuppgiftsbitradesavtalpdf?downloadMode=open
+kalla_url: https://politik.regionhalland.se/welcome-sv/namnder-styrelser/driftnamnden-hallands-sjukhus/mote-2026-12-02/agenda/delegation-2112-tecknande-av-personuppgiftsbitradesavtalpdf-90998?downloadMode=open
 sha256: e172949eab9d8b1aed33da8d56ec8b47a27ee48766547b5b2a8bf1e277089c60
 bytes: 219921
 sidor: 2
-hamtad: 2026-11-25T11:50:26+00:00
-konverterad: 2026-11-25T11:50:29+00:00
-pipeline: kommunhandlingar 0.14.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
+hamtad: 2026-12-19T08:21:04+00:00
+konverterad: 2026-12-19T08:21:07+00:00
+pipeline: kommunhandlingar 0.22.0 / pdfplumber 0.11.10 / pdfminer.six 20260107
 kvalitet: full
 fel: null
 kvalitet_per_sida: [ok, ok]
